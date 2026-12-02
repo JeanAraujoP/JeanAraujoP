@@ -166,9 +166,19 @@ Primaria Basica
 
 Adaptable
 
+Pensamiento crítico
+
 Enfoque en el aprendizaje continuo
 
 Resolutivo
+
+creativo
+
+Paciencia y perseverancia 
+
+Organización
+
+Autonomo
 
 ---
 
